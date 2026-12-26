@@ -1,42 +1,45 @@
 # Anderson Mateus
 
-**Técnico de Programação de Sistemas de Informação**  
-Desenvolvimento Web · Bases de Dados · Tecnologias de Informação
+**Técnico de Programação de Sistemas de Informação (TPSI/CET)**  
+Desenvolvimento Web · Bases de Dados · Sistemas de Informação · Suporte Técnico
 
-Estou a desenvolver competências na área dos sistemas de informação e do desenvolvimento de software. Interessa-me criar soluções práticas, compreender os problemas dos utilizadores e organizar o código para que seja claro, útil e fácil de manter.
+Estou em procura de uma oportunidade júnior na área de Tecnologias de Informação e mantenho uma atividade contínua de aprendizagem e desenvolvimento de projetos. Gosto de criar soluções práticas, compreender as necessidades dos utilizadores e escrever código organizado, seguro e fácil de manter.
 
-## Áreas de interesse
+## Atividade no GitHub
+
+Mantenho os meus repositórios atualizados com melhorias de documentação, organização e desenvolvimento. Utilizo Git e GitHub para acompanhar a evolução dos projetos, registar alterações e apresentar o meu trabalho de forma transparente.
+
+- [Ver a minha atividade e histórico de contribuições](https://github.com/andersonrocha2040-ai)
+- [Ver os commits recentes](https://github.com/andersonrocha2040-ai?tab=overview)
+
+## Projetos em destaque
+
+| Projeto | Descrição | Tecnologias |
+|---|---|---|
+| [Access Management System](https://github.com/andersonrocha2040-ai/SODECIA-ACCESS) | Projeto de aplicação de gestão, com foco em utilizadores, perfis e funcionalidades administrativas. | PHP, SQL, JavaScript |
+| [Corporate Dashboard](https://github.com/andersonrocha2040-ai/sodecia-corporate-tv) | Interface web para organizar e apresentar indicadores, métricas e notícias num ecrã central. | React, JavaScript, Vite |
+| [Portefólio pessoal](https://github.com/andersonrocha2040-ai/andersonrocha) | Website para apresentar o meu percurso, competências, projetos e contactos. | HTML, CSS, JavaScript |
+
+## Competências e interesses
 
 - Desenvolvimento web e aplicações de gestão.
 - Programação com PHP e JavaScript.
 - Bases de dados relacionais e SQL.
-- Integração de sistemas e automatização de processos.
-- Redes, segurança e boas práticas de desenvolvimento.
+- Git, GitHub e controlo de versões.
+- Redes, suporte técnico e administração de sistemas.
+- Testes, documentação e boas práticas de segurança.
 
-## Tecnologias e ferramentas
+**Tecnologias e ferramentas:** HTML5, CSS3, JavaScript, PHP, Node.js, Express, MySQL/MariaDB, SQLite, Git, GitHub, Docker, XAMPP e Cisco Packet Tracer.
 
-**Desenvolvimento:** HTML5, CSS3, JavaScript e PHP  
-**Dados:** SQL, MySQL / MariaDB e SQLite  
-**Ferramentas:** Git, GitHub, Visual Studio, XAMPP e Docker  
-**Outros:** Node.js, Express e Cisco Packet Tracer
+As tecnologias indicadas correspondem a áreas de estudo e trabalho em projetos; o nível de experiência varia consoante a tecnologia.
 
-As tecnologias indicadas representam áreas de estudo e trabalho em projetos. A experiência prática varia consoante a tecnologia e o projeto.
+## Como trabalho
 
-## Projetos em destaque
-
-| Projeto | Descrição |
-|---|---|
-| [Corporate Dashboard](https://github.com/andersonrocha2040-ai/sodecia-corporate-tv) | Interface web para organizar e apresentar indicadores, métricas e notícias num ecrã central. |
-| [Access Management System](https://github.com/andersonrocha2040-ai/SODECIA-ACCESS) | Aplicação de gestão em desenvolvimento, com foco em utilizadores, perfis e funcionalidades administrativas. |
-| [Portefólio pessoal](https://github.com/andersonrocha2040-ai/andersonrocha) | Website desenvolvido com HTML, CSS e JavaScript para apresentar percurso, competências e projetos. |
-
-## Princípios de trabalho
-
-- Código legível e organizado.
-- Segurança e proteção de dados.
-- Testes e validação antes de considerar uma solução concluída.
-- Aprendizagem contínua e colaboração.
-- Tecnologia orientada para problemas reais.
+- Procuro compreender o problema antes de implementar uma solução.
+- Organizo o código para facilitar a leitura e manutenção.
+- Registo alterações com commits claros e objetivos.
+- Valido as funcionalidades e corrijo problemas de forma progressiva.
+- Tenho atenção à segurança, privacidade e experiência dos utilizadores.
 
 ## Contactos
 
